@@ -7,7 +7,7 @@ L’application permet notamment la gestion des utilisateurs, des rôles, des co
 
 Le projet s’inscrit dans une démarche d’architecture logicielle moderne et durable, avec une séparation claire entre la logique métier et les aspects techniques afin d’assurer une évolutivité maîtrisée.
 
----
+
 
 ## Architecture du projet
 
@@ -26,7 +26,7 @@ Cette architecture permet :
 * **Application** : orchestration des cas d’usage
 * **Infrastructure** : base de données, API REST, services externes
 
----
+
 
 ## Fonctionnalités principales
 
@@ -44,7 +44,7 @@ Cette architecture permet :
 * Gestionnaire RH
 * Administrateur
 
----
+
 
 ## Conception logicielle
 
@@ -64,7 +64,7 @@ La conception repose sur des diagrammes UML (cas d’utilisation, classes, séqu
 
 Ces choix permettent une architecture claire, extensible et maintenable.
 
----
+
 
 ## Sécurité et persistance
 
@@ -74,7 +74,7 @@ Ces choix permettent une architecture claire, extensible et maintenable.
 * Communications chiffrées en HTTPS
 * Journalisation des actions pour la conformité RGPD
 
----
+
 
 ## Éco-conception
 
@@ -85,7 +85,7 @@ PeopleFirst intègre des principes d’éco-conception afin de limiter son empre
 * limitation des échanges réseau inutiles,
 * optimisation de la maintenabilité pour prolonger la durée de vie du logiciel.
 
----
+
 
 ## Auteur
 
@@ -93,7 +93,7 @@ Projet réalisé dans le cadre d’une conception logicielle autour de la platef
 
 Auteur : * Pelagie AINTANGAR *
 
----
+
 
 ## Licence
 
